@@ -2,7 +2,7 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
-本项目的官网卡片：[格子科研计算机](https://www.hequbing.com/#p-grid-research-computer)
+本项目在官网的专页：[格子科研计算机](https://www.hequbing.com/projects/grid-research-computer)
 
 **一台会拦住自己的科学发现仪器。**
 
@@ -132,4 +132,3 @@ Node.js，无第三方运行时依赖，**无 GPU**，普通笔记本分钟级�
 - [科研平权 · Personal Science](https://github.com/dongsheng123132/personal-science): 21 个在家就能做的实验：每页写清要什么、怎么做、坑在哪、怎么算做成，失败的也收。CC0，随便抄。
 - [PaperGuard 论文体检](https://github.com/dongsheng123132/paperguard): 扫描统计自洽、数字一致与图片复用的潜在问题，输出报告辅助人工复核。疑点并非学术不端结论。
 
-全部项目见[官网项目索引](https://www.hequbing.com/#p-grid-research-computer)。

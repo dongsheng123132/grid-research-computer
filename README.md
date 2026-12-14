@@ -2,6 +2,8 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
+本项目的官网卡片：[格子科研计算机](https://www.hequbing.com/#p-grid-research-computer)
+
 **一台会拦住自己的科学发现仪器。**
 
 AI 在科学数据里找空白时，把「数据库里没有」当成「世界上没有」，而仪器内部对此完全失明。
@@ -121,3 +123,13 @@ Node.js，无第三方运行时依赖，**无 GPU**，普通笔记本分钟级�
 ## 许可证
 
 [Apache-2.0](LICENSE)
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [2Origin Computer 本源计算架构](https://github.com/dongsheng123132/2origin-computer): 围绕状态持久化、动作迁移和经验积累探索长程 AI 计算机。开放架构草案、实验记录与长程任务挑战。
+- [科研平权 · Personal Science](https://github.com/dongsheng123132/personal-science): 21 个在家就能做的实验：每页写清要什么、怎么做、坑在哪、怎么算做成，失败的也收。CC0，随便抄。
+- [PaperGuard 论文体检](https://github.com/dongsheng123132/paperguard): 扫描统计自洽、数字一致与图片复用的潜在问题，输出报告辅助人工复核。疑点并非学术不端结论。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-grid-research-computer)。
